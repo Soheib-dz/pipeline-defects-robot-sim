@@ -19,7 +19,7 @@ class YoloNode(Node):
         self.pub = self.create_publisher(String, 'detection_event', 10)
 
         # Load your YOLO model
-        self.model = YOLO("/home/souhib/CRTI/src/Code/BestNoCorr.pt")
+        self.model = YOLO("/home/souhib/CRTI/src/Code/Corr.pt")
 
         self.get_logger().info("✅ YOLO node started, waiting for /camera frames...")
 

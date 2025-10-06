@@ -6,6 +6,12 @@
             <real_time_factor>1.0</real_time_factor>
         </physics>
 
+<include>
+  <uri>model://test_tunnel</uri>
+  <pose>5.8393 -20.2138 0.9081 0.1180 0 2.3584</pose>
+</include>
+
+
 
 <plugin filename="ignition-gazebo-sensors-system"
         name="ignition::gazebo::systems::Sensors">
@@ -69,15 +75,6 @@
                 </visual>
             </link>
         </model>
-        
-        
-        
-       <include>
-<uri>
-https://fuel.gazebosim.org/1.0/OpenRobotics/models/MARBLE_HD2_VISUALS_ONLY
-</uri>
-<scale>50 50 50</scale>
-</include> 
         
         
 
