@@ -1,0 +1,30 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="pipe_rust">
+    <static>true</static>
+
+    <link name="pipe_link">
+      <visual name="pipe_visual">
+        <geometry>
+          <mesh>
+            <uri>model://pipe_rust/Blinder_Pipe_Rust_Crack.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://pipe_rust</uri>
+            <name>Rust_Material</name>
+          </script>
+        </material>
+      </visual>
+
+      <collision name="pipe_collision">
+        <geometry>
+          <mesh>
+            <uri>model://pipe_rust/Blinder_Pipe_Rust_Crack.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="test_tunnel">
+    <static>true</static>
+    <link name="link">
+      <visual name="tunnel_visual">
+        <geometry>
+          <mesh>
+            <uri>model://test_tunnel/meshes/Blinder_Pipe_Rust_Crack.dae</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      </visual>
+      <collision name="tunnel_collision">
+        <geometry>
+          <mesh>
+            <uri>model://test_tunnel/meshes/Blinder_Pipe_Rust_Crack.dae</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>
